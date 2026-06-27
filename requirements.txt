@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic>=2
+torch
+transformers
+accelerate
+safetensors
+numpy
+requests
